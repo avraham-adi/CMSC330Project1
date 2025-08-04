@@ -1,0 +1,4 @@
+Scene Polygons (500, 500)
+  Text Color(100, 100, 100) at (40, 10) "Test Case 3";
+  RegularPolygon Color(0, 0, 0) at (450, 450) Sides 5 Radius 150;
+End.

@@ -1,0 +1,6 @@
+Scene Polygons (500, 500)
+  RightTriangle Color (156, 12, 45) at (200, 100) Height 75 Width 50;
+  Rectangle Color (100, 128, 255) at (200, 60) Height 150 Width 50;
+  Isosceles Color (255, 0, 0) at (120, 120) Height -100 Width -200;
+  Text Color(255, 100, 0) at (400, 200) "Test Case 1";
+End.

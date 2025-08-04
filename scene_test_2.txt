@@ -1,0 +1,4 @@
+Scene Polygons (500, 500)
+  Right Triangle Color (255, 0, 0) at (50, 30) Height 100 Width 300;
+  Parallelogram Color (0, 0, 0) at (250, 30) (200, 120) Offset 50;
+End.
